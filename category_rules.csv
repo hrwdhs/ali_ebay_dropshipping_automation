@@ -1,0 +1,76 @@
+Category ID,Category Name,Keywords,Priority
+11504,Men's Shoes > Sandals & Beach Shoes,men+sandals|mens+sandals|male+sandals|men+beach+shoes|mens+beach+shoes|men+flip+flops|mens+flip+flops,110
+15709,Men's Shoes > Trainers,men+trainers|mens+trainers|male+trainers|men+sneakers|mens+sneakers|male+sneakers|men+running+shoes|mens+running+shoes|men+sport+shoes|mens+sport+shoes|men+athletic+shoes|mens+athletic+shoes,100
+24087,Men's Shoes > Casual Shoes,men+casual+shoes|mens+casual+shoes|male+casual+shoes|men+loafers|mens+loafers|men+walking+shoes|mens+walking+shoes,80
+11498,Men's Shoes > Boots,men+boots|mens+boots|male+boots|men+ankle+boots|mens+ankle+boots,80
+62107,Women's Shoes > Sandals,women+sandals|womens+sandals|ladies+sandals|lady+sandals|women+beach+shoes|ladies+beach+shoes|women+flip+flops|ladies+flip+flops,110
+95672,Women's Shoes > Trainers,women+trainers|womens+trainers|ladies+trainers|women+sneakers|womens+sneakers|ladies+sneakers|women+running+shoes|ladies+running+shoes|women+sport+shoes|ladies+sport+shoes,100
+45333,Women's Shoes > Flats,women+flats|womens+flats|ladies+flats|women+ballet+shoes|ladies+ballet+shoes,80
+55793,Women's Shoes > Heels,women+heels|womens+heels|ladies+heels|women+high+heels|ladies+high+heels,80
+20349,"Mobile Phone Accessories > Cases, Covers & Skins",phone+case|phone+cover|mobile+case|mobile+cover|iphone+case|iphone+cover|samsung+case|samsung+cover|case+iphone|case+samsung,100
+123422,Mobile Phone Accessories > Cables & Adapters,phone+cable|mobile+cable|usb+cable|charging+cable|charger+cable|usb-c+cable|lightning+cable,80
+123417,Mobile Phone Accessories > Chargers & Docks,phone+charger|mobile+charger|usb+charger|wall+charger|wireless+charger|charging+dock,80
+15687,Men's Clothing > T-Shirts,men+t-shirt|mens+t-shirt|men+tshirt|mens+tshirt|men+tee|mens+tee,90
+155183,Men's Clothing > Hoodies & Sweatshirts,men+hoodie|mens+hoodie|men+sweatshirt|mens+sweatshirt|men+jumper|mens+jumper,90
+57989,Men's Clothing > Trousers,men+trousers|mens+trousers|men+pants|mens+pants|men+joggers|mens+joggers,80
+15689,Men's Clothing > Shorts,men+shorts|mens+shorts,80
+52365,Men's Accessories > Hats,men+hat|mens+hat|men+cap|mens+cap|baseball+cap,70
+45230,Women's Accessories > Hats,women+hat|womens+hat|ladies+hat|women+cap|womens+cap|ladies+cap,70
+178893,Smart Watches,smartwatch|smart+watch|fitness+watch|fitness+tracker|smart+bracelet|android+watch|bluetooth+watch|gps+watch,100
+182068,Smart Watch Accessories > Watch Straps,smart+watch+strap|watch+strap|watch+band|apple+watch+strap|galaxy+watch+strap|silicone+watch+strap,90
+182067,Smart Watch Accessories > Smart Watch Cases,smart+watch+case|apple+watch+case|galaxy+watch+case|watch+cover,80
+182066,Smart Watch Accessories > Screen Protectors,smart+watch+screen+protector|watch+screen+protector|apple+watch+screen+protector,80
+58540,Mobile Phone Accessories > Screen Protectors,phone+screen+protector|mobile+screen+protector|iphone+screen+protector|samsung+screen+protector|tempered+glass,95
+35190,Mobile Phone Accessories > Holders & Mounts,phone+holder|phone+mount|mobile+holder|mobile+mount|car+phone+holder|bike+phone+mount,85
+80077,Mobile Phone Accessories > Headsets,phone+headset|mobile+headset|bluetooth+headset|handsfree+headset,75
+20357,Mobile Phone Accessories > Batteries,phone+battery|mobile+battery|replacement+battery|iphone+battery|samsung+battery,70
+48677,Mobile Phone Accessories > Styluses,stylus+pen|touch+pen|tablet+stylus|phone+stylus,70
+182064,Smart Watch Accessories,smart+watch+accessory|smartwatch+accessory|watch+charger|watch+protector,60
+112529,Headphones,earbuds|earphones|headphones|wireless+earbuds|bluetooth+earbuds|bluetooth+earphones|gaming+headset,95
+14990,Portable Audio Accessories,audio+cable|aux+cable|headphone+case|earbud+case|earphone+case,70
+11700,Tablets & eBook Readers,tablet|android+tablet|ipad|ebook+reader|e-reader,80
+176970,Tablet & eBook Reader Cases,tablet+case|ipad+case|tablet+cover|ipad+cover|ebook+case,80
+175673,Laptop Cases & Bags,laptop+bag|laptop+sleeve|notebook+bag|macbook+case|macbook+sleeve,80
+31530,Computer Cables & Connectors,hdmi+cable|displayport+cable|ethernet+cable|usb+adapter|usb+hub|type-c+hub|cable+adapter,80
+51071,Keyboards & Keypads,keyboard|wireless+keyboard|gaming+keyboard|mechanical+keyboard|bluetooth+keyboard,80
+23160,Mice, Trackballs & Touchpads,mouse|wireless+mouse|gaming+mouse|bluetooth+mouse|computer+mouse,80
+42154,Garden Lighting,garden+light|solar+light|outdoor+light|led+garden+light|solar+lamp|pathway+light,85
+20498,Garden Ornaments,garden+ornament|garden+statue|garden+decor|outdoor+ornament|garden+figurine,70
+25863,Garden & Patio Furniture,garden+chair|patio+chair|outdoor+chair|garden+table|patio+table|outdoor+furniture,80
+29518,Garden Power Tools & Equipment,garden+tool|pruning+shears|hedge+trimmer|grass+trimmer|lawn+mower,70
+43502,Home Lighting,ceiling+light|wall+light|table+lamp|floor+lamp|led+lamp|night+light|desk+lamp,85
+20697,Light Bulbs,led+bulb|light+bulb|smart+bulb|e27+bulb|gu10+bulb,85
+20706,String & Fairy Lights,fairy+lights|string+lights|led+strip|led+strip+light|rgb+strip+light,90
+43503,Lampshades & Lightshades,lampshade|lightshade|lamp+shade|ceiling+shade,70
+20625,Kitchen Storage & Organisation,kitchen+storage|spice+rack|food+container|storage+jar|kitchen+organizer|kitchen+organiser,85
+20635,Kitchen Utensils,kitchen+utensil|spatula|tongs|whisk|peeler|kitchen+tool,75
+20667,Cookware,pot+pan|frying+pan|saucepan|cookware|baking+tray|air+fryer+liner,75
+11827,Dinnerware & Serveware,plate|bowl|cup|mug|dinnerware|serving+tray,70
+20710,Home Storage Solutions,storage+box|storage+basket|drawer+organizer|drawer+organiser|wardrobe+organizer|closet+organizer,80
+20444,Bathroom Accessories,shower+caddy|soap+dish|toothbrush+holder|bathroom+shelf|toilet+brush|bathroom+organizer,80
+180923,Hair Styling Tools,hair+dryer|hair+straightener|curling+iron|hair+curler|hot+comb|hair+styler,80
+36409,Make-Up Tools & Accessories,makeup+brush|makeup+sponge|beauty+blender|eyelash+curler|makeup+bag,80
+177731,Nail Art Accessories,nail+art|nail+stickers|nail+tips|gel+nail|nail+lamp|uv+nail+lamp,80
+11838,Skin Care Tools,face+roller|gua+sha|blackhead+remover|facial+brush|skin+scrubber,70
+177792,Vehicle Phone Holders & Mounts,car+phone+holder|car+phone+mount|dashboard+phone+holder|windscreen+phone+holder,90
+180141,Vehicle Chargers & Adapters,car+charger|usb+car+charger|12v+charger|cigarette+lighter+charger,85
+33707,Vehicle Interior Accessories,car+organizer|car+organiser|seat+cover|steering+wheel+cover|car+mat|cup+holder,75
+33717,Vehicle Exterior Accessories,car+sticker|car+decal|door+protector|bumper+protector|car+cover,70
+63057,Dog Collars,dog+collar|puppy+collar|led+dog+collar|pet+collar,85
+20742,Dog Leads & Harnesses,dog+lead|dog+leash|dog+harness|puppy+harness|pet+harness,85
+20744,Dog Toys,dog+toy|chew+toy|puppy+toy|pet+toy,80
+20737,Cat Toys,cat+toy|kitten+toy|cat+tunnel|cat+wand,80
+11731,Action Figures,action+figure|toy+figure|anime+figure|collectible+figure|model+figure,85
+261068,Building Toys,building+blocks|brick+set|construction+toy|building+toy|lego+compatible,80
+19071,Educational Toys,educational+toy|learning+toy|stem+toy|montessori+toy,75
+19169,Remote Control Toys,remote+control+car|rc+car|rc+drone|remote+control+toy|rc+helicopter,80
+177832,Baby Toys,baby+toy|teething+toy|rattle|sensory+toy,75
+261953,Baby Clothing,baby+clothes|baby+romper|baby+bodysuit|baby+onesie|infant+clothes,75
+3082,Women's Dresses,women+dress|womens+dress|ladies+dress|summer+dress|maxi+dress|mini+dress,85
+53159,Women's Tops & Shirts,women+top|womens+top|ladies+top|women+blouse|ladies+blouse|crop+top,85
+63861,Women's Coats Jackets & Waistcoats,women+jacket|womens+jacket|ladies+jacket|women+coat|ladies+coat,80
+11555,Women's Jeans,women+jeans|womens+jeans|ladies+jeans|denim+jeans,75
+11554,Women's Trousers,women+trousers|womens+trousers|ladies+trousers|women+pants,75
+1059,Men's Coats Jackets & Waistcoats,men+jacket|mens+jacket|men+coat|mens+coat|bomber+jacket,80
+11484,Men's Jeans,men+jeans|mens+jeans|denim+jeans,75
+3002,Men's Shirts,men+shirt|mens+shirt|button+shirt|dress+shirt,75

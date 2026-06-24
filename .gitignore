@@ -1,0 +1,35 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local product lists and generated outputs
+input_links.csv
+output_*.csv
+research_output.csv
+image_audit.csv
+UPLOADED_ON_EBAY.xls
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Playwright/browser artifacts
+playwright-report/
+test-results/
+
+# macOS / editor files
+.DS_Store
+.vscode/
+.idea/
